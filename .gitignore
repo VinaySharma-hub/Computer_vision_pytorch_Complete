@@ -1,0 +1,49 @@
+# Virtual environments
+.venv/
+opencv_env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Videos
+*.mp4
+*.avi
+*.mov
+
+# Models
+*.pt
+*.pth
+
+# Dataset
+dataset/
+
+# VSCode
+.vscode/# Virtual environments
+.venv/
+opencv_env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Videos
+*.mp4
+*.avi
+*.mov
+
+# Models
+*.pt
+*.pth
+
+# Dataset
+dataset/
+
+# VSCode
+.vscode/
